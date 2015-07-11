@@ -1,0 +1,126 @@
+##Options
+
+* __life__ number of milliseconds that the notification will be visible (default: 10000)
+* __heading__ short heading for the notification
+* __icon__ string for the icon
+    * Open the included demo file for an example of the included icons
+* __theme__ string for the theme (default: 'teal')
+    * Custom themes should be named .jquery-notific8-notification.[theme name] in your stylesheet - see note below about custom themes
+* __sticky__ boolean for whether or not the notification should stick
+    * If sticky is set to true, life will be ignored if it is also set
+* __horizontalEdge__ string value for top or bottom of the page (default: 'top')
+    * only accepts values 'top' and 'bottom'
+* __verticalEdge__ string value for left or right of the page (default: 'right')
+    * only accepts values 'left' and 'right'
+* __zindex__ integer value for the z-index (default: 1100)
+    * this must be set before calling notific8 to create a notification via either config/configure or zindex
+* __closeText__ string for the text on the close button (default: 'close')
+* __onInit__ function that takes one parameter containing the data that notific8 is initialized with
+* __onCreate__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
+* __onClose__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
+
+All of these settings are available to be configured. The configure function is used if you have specific settings such as theme and life that you want every notification to share. By configuring these settings, they become the new defaults and you don't have to type them for every notification. The configure function can be called multiple times.
+
+##Usage
+
+    // basic
+    $.notific8('My notification message goes here.');
+    // with a life set
+    $.notific8('My notification message has a life span.', {life: 5000});
+    // with a heading
+    $.notific8('My notification has a heading line.', {heading: 'Notification Heading'});
+    // with an icon
+    $.notific8('My notification has an icon.', {icon: 'check-mark-2'});
+    // with a theme
+    $.notific8('My notification has a theme.', {theme: 'amethyst'});
+    // make the notification sticky
+    $.notific8('My notification is sticky.', {sticky: true});
+    // change whether to notification is at the top or bottom
+    $.notific8('My notification is at the bottom.', {horizontalEdge: 'bottom'});
+    // change whether to notification is on the left or right
+    $.notific8('My notification is on the left.', {verticalEdge: 'left'});
+    // set the z-index
+    $.notific8('My notification has a z-index of 1500.', {zindex: 1500});
+    // with custom close text
+    $.notific8('Custom close text.', {closeText: 'près');
+    // onInit event
+    $.notific8('onInit event example.', {
+      onInit: function(data) {
+        console.log('--onInit--');
+        console.log('data:');
+        console.log(data);
+      }
+    }
+    // onCreate event
+    $.notific8('onCreate event example.', {
+      onCreate: function(notification, data) {
+        console.log('--onCreate--');
+        console.log('notification:');
+        console.log(notification);
+        console.log('data:');
+        console.log(data);
+      }
+    }
+    // onClose event
+    $.notific8('onClose event example.', {
+      onClose: function(notification, data) {
+        console.log('--onClose--');
+        console.log('notification:');
+        console.log(notification);
+        console.log('data:');
+        console.log(data);
+      }
+    }
+    // all options set
+    $.notific8('My notification with all options.', {
+      life: 5000,
+      heading: 'Notification Heading',
+      icon: 'check-mark-2',
+      theme: 'amethyst',
+      sticky: true,
+      horizontalEdge: 'bottom',
+      verticalEdge: 'left',
+      zindex: 1500,
+      closeText: 'près',
+      onInit: function(data) {
+        console.log('--onInit--');
+        console.log('data:');
+        console.log(data);
+      },
+      onCreate: function(notification, data) {
+        console.log('--onCreate--');
+        console.log('notification:');
+        console.log(notification);
+        console.log('data:');
+        console.log(data);
+      },
+      onClose: function(notification, data) {
+        console.log('--onClose--');
+        console.log('notification:');
+        console.log(notification);
+        console.log('data:');
+        console.log(data);
+      }
+    });
+
+    // set up your own default settings to save time and typing later
+    // NOTE this is not required
+    $.notific8('configure', {
+      life: 5000,
+      theme: 'ruby',
+      icon: 'minus-circle',
+      sticky: true,
+      horizontalEdge: 'bottom',
+      verticalEdge: 'left',
+      zindex: 1500,
+      closeText: 'près'
+    });
+
+    // set the zindex
+    $.notific8('zindex', 1500);
+
+    // destroy the plug-in's foot print (can be initialized by calling the plug-in again)
+    $.notific8('destroy');
+
+    // remove all visible notifications but leaves the plug-in's foot print
+    $.notific8('remove');
