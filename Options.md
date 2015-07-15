@@ -4,6 +4,8 @@
 * __heading__ short heading for the notification
 * __icon__ string for the icon
     * Open the included demo file for an example of the included icons
+* __family__ string for the theme family (default: 'legacy') (added in 2.0)
+    * Custom theme families should be named .jquery-notific8-notification.family-[family name] in your stylesheet
 * __theme__ string for the theme (default: 'teal')
     * Custom themes should be named .jquery-notific8-notification.[theme name] in your stylesheet - see note below about custom themes
 * __sticky__ boolean for whether or not the notification should stick
@@ -31,6 +33,8 @@ All of these settings are available to be configured. The configure function is 
     $.notific8('My notification has a heading line.', {heading: 'Notification Heading'});
     // with an icon
     $.notific8('My notification has an icon.', {icon: 'check-mark-2'});
+    // with a theme family
+    $.notific8('My notification has a theme family.', {family: 'hipchat'});
     // with a theme
     $.notific8('My notification has a theme.', {theme: 'amethyst'});
     // make the notification sticky
@@ -76,6 +80,7 @@ All of these settings are available to be configured. The configure function is 
       life: 5000,
       heading: 'Notification Heading',
       icon: 'check-mark-2',
+      family: 'hipchat',
       theme: 'amethyst',
       sticky: true,
       horizontalEdge: 'bottom',
@@ -107,6 +112,7 @@ All of these settings are available to be configured. The configure function is 
     // NOTE this is not required
     $.notific8('configure', {
       life: 5000,
+      family: 'hipchat'
       theme: 'ruby',
       icon: 'minus-circle',
       sticky: true,
