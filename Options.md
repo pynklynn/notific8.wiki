@@ -34,7 +34,7 @@ All of these settings are available to be configured. The configure function is 
     // with an icon
     $.notific8('My notification has an icon.', {icon: 'check-mark-2'});
     // with a theme family
-    $.notific8('My notification has a theme family.', {family: 'hipchat'});
+    $.notific8('My notification has a theme family.', {family: 'chicchat'});
     // with a theme
     $.notific8('My notification has a theme.', {theme: 'amethyst'});
     // make the notification sticky
@@ -80,7 +80,7 @@ All of these settings are available to be configured. The configure function is 
       life: 5000,
       heading: 'Notification Heading',
       icon: 'check-mark-2',
-      family: 'hipchat',
+      family: 'chicchat',
       theme: 'amethyst',
       sticky: true,
       horizontalEdge: 'bottom',
@@ -112,7 +112,7 @@ All of these settings are available to be configured. The configure function is 
     // NOTE this is not required
     $.notific8('configure', {
       life: 5000,
-      family: 'hipchat'
+      family: 'chicchat'
       theme: 'ruby',
       icon: 'minus-circle',
       sticky: true,
