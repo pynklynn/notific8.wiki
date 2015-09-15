@@ -16,4 +16,4 @@ Custom themes can be created for this family by calling the `notific8_chicchat_t
 
 The Atomic theme family was added in version 2.1.0. It was inspired by the design of the notifications built into the Atom editor by GitHub. Built in themes for this them family include: amethyst, cerulean, mustard, onyx, pear, and tomato.
 
-Custom themes can be created for this family by calling the `notificat_atomic_theme` mixin.
+Custom themes can be created for this family by calling the `notific8_atomic_theme` mixin.
