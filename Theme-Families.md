@@ -8,6 +8,12 @@ Custom themes can be created for this family by calling the `notific8_legacy_the
 
 ## ChicChat
 
-The ChicChat theme family was added in version 2.0.0. It was inspired by the design of the notifications built into the HipChat notifications. Built in themes for this theme family include: cobalt, ruby, honey, and shamrock.
+The ChicChat theme family was added in version 2.0.0. It was inspired by the design of the notifications built into the HipChat application by Atlassian. Built in themes for this theme family include: cobalt, ruby, honey, and shamrock.
 
 Custom themes can be created for this family by calling the `notific8_chicchat_theme` mixin.
+
+## Atomic
+
+The Atomic theme family was added in version 2.1.0. It was inspired by the design of the notifications built into the Atom editor by GitHub. Built in themes for this them family include: amethyst, cerulean, mustard, onyx, pear, and tomato.
+
+Custom themes can be created for this family by calling the `notificat_atomic_theme` mixin.
