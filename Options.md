@@ -17,6 +17,7 @@
 * __zindex__ integer value for the z-index (default: 1100)
     * this must be set before calling notific8 to create a notification via either config/configure or zindex
 * __closeText__ string for the text on the close button (default: 'close')
+* __namespace__ CSS namespace used for customization (default: 'namespace') (added in 2.2 It's rare that this should be changed. If it is set, make sure your Sass file is compiled with the proper namespace set.
 * __onInit__ function that takes one parameter containing the data that notific8 is initialized with
 * __onCreate__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
 * __onClose__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
