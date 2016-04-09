@@ -49,6 +49,8 @@ All of these settings are available to be configured. The configure function is 
     $.notific8('My notification has a z-index of 1500.', {zindex: 1500});
     // with custom close text
     $.notific8('Custom close text.', {closeText: 'près');
+    // with a height
+    $.notific8('This notification has a height.', {height: 200});
     // onInit event
     $.notific8('onInit event example.', {
       onInit: function(data) {
@@ -84,6 +86,7 @@ All of these settings are available to be configured. The configure function is 
       icon: 'check-mark-2',
       family: 'chicchat',
       theme: 'amethyst',
+      height: 220,
       sticky: true,
       horizontalEdge: 'bottom',
       verticalEdge: 'left',
