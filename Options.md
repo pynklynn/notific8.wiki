@@ -115,6 +115,7 @@ All of these settings are available to be configured. The configure function is 
 
     // set up your own default settings to save time and typing later
     // NOTE this is not required
+    // NOTE the defaults for each theme family are assigned as properties of the height
     $.notific8('configure', {
       life: 5000,
       family: 'chicchat'
@@ -124,7 +125,12 @@ All of these settings are available to be configured. The configure function is 
       horizontalEdge: 'bottom',
       verticalEdge: 'left',
       zindex: 1500,
-      closeText: 'près'
+      closeText: 'près',
+      height: {
+        legacy: 100,
+        atomic: 200,
+        chicchat: 3000
+      }
     });
 
     // set the zindex
