@@ -21,6 +21,7 @@
 * __onInit__ function that takes one parameter containing the data that notific8 is initialized with
 * __onCreate__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
 * __onClose__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
+* __height__ (default varies depending on theme family, see CSS) (added in 3.0.1) option allow to the notification to be taller while maintaining the ability to maintain animations 
 
 All of these settings are available to be configured. The configure function is used if you have specific settings such as theme and life that you want every notification to share. By configuring these settings, they become the new defaults and you don't have to type them for every notification. The configure function can be called multiple times.
 
