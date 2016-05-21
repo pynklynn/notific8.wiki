@@ -6,7 +6,6 @@
     * Open the included demo file for an example of the included icons
 * __family__ (deprecated) string for the theme family (default: 'legacy') (added in 2.0)
     * DEPRECATED in version 3.2, will be removed in 4.0 - use the option `theme` instead
-    * Custom theme families should be named .notific8-notification.family-[family name] in your stylesheet
 * __theme__ string for the theme (default: 'legacy')
     * Starting in version 3.2, this corresponds to the name of the theme and `color` replaces the former functionality. The plug-in will change the settings and be backwards until version 4.0. Please update your code as soon as possible to the new settings.
     * Custom themes should be named .notific8-notification.family-[theme name] in your stylesheet - see note below about custom themes
