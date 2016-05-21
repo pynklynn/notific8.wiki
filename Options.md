@@ -4,10 +4,14 @@
 * __heading__ short heading for the notification
 * __icon__ string for the icon
     * Open the included demo file for an example of the included icons
-* __family__ string for the theme family (default: 'legacy') (added in 2.0)
-    * Custom theme families should be named .jquery-notific8-notification.family-[family name] in your stylesheet
-* __theme__ string for the theme (default: 'teal')
-    * Custom themes should be named .jquery-notific8-notification.[theme name] in your stylesheet - see note below about custom themes
+* __family__ (deprecated) string for the theme family (default: 'legacy') (added in 2.0)
+    * DEPRECATED in version 3.2, will be removed in 4.0 - use the option `theme` instead
+    * Custom theme families should be named .notific8-notification.family-[family name] in your stylesheet
+* __theme__ string for the theme (default: 'legacy')
+    * Starting in version 3.2, this corresponds to the name of the theme and `color` replaces the former functionality. The plug-in will change the settings and be backwards until version 4.0. Please update your code as soon as possible to the new settings.
+    * Custom themes should be named .notific8-notification.family-[theme name] in your stylesheet - see note below about custom themes
+* __color__ string for the theme color (default: 'teal') (added in 3.2)
+    * Custom theme colors should be named .notific8-notification.[color] in your stylesheet - see note below about custom themes
 * __sticky__ boolean for whether or not the notification should stick
     * If sticky is set to true, life will be ignored if it is also set
 * __horizontalEdge__ string value for top or bottom of the page (default: 'top')
