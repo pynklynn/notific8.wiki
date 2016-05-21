@@ -1,1 +1,0 @@
-The code for notific8 is written in Sass (SCSS format) to make it easier to include in parent projects using Sass and also to create custom theme colors for the themes built into the plug-in. To create a custom color for an existing theme, view the mixin function at the top of each theme's Sass file to find the name of the mixin as well as the properties it takes.
