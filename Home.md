@@ -2,4 +2,4 @@ Thanks for using the notific8 JavaScript plug-in. Below are some pages to help w
 
 * [Options](https://github.com/ralivue/notific8/wiki/Options)
 * [Themes](https://github.com/ralivue/notific8/wiki/Themes)
-* [Modules](https://github.com/ralivue/notific8/wiki/Modules)
+* [Modules - JavaScript](https://github.com/ralivue/notific8/wiki/Modules---JavaScript)
