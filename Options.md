@@ -31,117 +31,123 @@ All of these settings are available to be configured. The configure function is 
 
 ##Usage
 
-    // basic
-    $.notific8('My notification message goes here.');
-    // with a life set
-    $.notific8('My notification message has a life span.', {life: 5000});
-    // with a heading
-    $.notific8('My notification has a heading line.', {heading: 'Notification Heading'});
-    // with an icon
-    $.notific8('My notification has an icon.', {icon: 'check-mark-2'});
-    // with a theme family
-    $.notific8('My notification has a theme family.', {family: 'chicchat'});
-    // with a theme
-    $.notific8('My notification has a theme.', {theme: 'amethyst'});
-    // make the notification sticky
-    $.notific8('My notification is sticky.', {sticky: true});
-    // change whether to notification is at the top or bottom
-    $.notific8('My notification is at the bottom.', {horizontalEdge: 'bottom'});
-    // change whether to notification is on the left or right
-    $.notific8('My notification is on the left.', {verticalEdge: 'left'});
-    // set the z-index
-    $.notific8('My notification has a z-index of 1500.', {zindex: 1500});
-    // with custom close text
-    $.notific8('Custom close text.', {closeText: 'près');
-    // with a height
-    $.notific8('This notification has a height.', {height: 200});
-    // onInit event
-    $.notific8('onInit event example.', {
-      onInit: function(data) {
-        console.log('--onInit--');
-        console.log('data:');
-        console.log(data);
-      }
-    }
-    // onCreate event
-    $.notific8('onCreate event example.', {
-      onCreate: function(notification, data) {
-        console.log('--onCreate--');
-        console.log('notification:');
-        console.log(notification);
-        console.log('data:');
-        console.log(data);
-      }
-    }
-    // onClose event
-    $.notific8('onClose event example.', {
-      onClose: function(notification, data) {
-        console.log('--onClose--');
-        console.log('notification:');
-        console.log(notification);
-        console.log('data:');
-        console.log(data);
-      }
-    }
-    // all options set
-    $.notific8('My notification with all options.', {
-      life: 5000,
-      heading: 'Notification Heading',
-      icon: 'check-mark-2',
-      family: 'chicchat',
-      theme: 'amethyst',
-      height: 220,
-      sticky: true,
-      horizontalEdge: 'bottom',
-      verticalEdge: 'left',
-      zindex: 1500,
-      closeText: 'près',
-      onInit: function(data) {
-        console.log('--onInit--');
-        console.log('data:');
-        console.log(data);
-      },
-      onCreate: function(notification, data) {
-        console.log('--onCreate--');
-        console.log('notification:');
-        console.log(notification);
-        console.log('data:');
-        console.log(data);
-      },
-      onClose: function(notification, data) {
-        console.log('--onClose--');
-        console.log('notification:');
-        console.log(notification);
-        console.log('data:');
-        console.log(data);
-      }
-    });
+```javascript
+// basic
+notific8('My notification message goes here.');
+// with a life set
+notific8('My notification message has a life span.', { life: 5000 });
+// with a heading
+notific8('My notification has a heading line.', { heading: 'Notification Heading' });
+// with an icon
+notific8('My notification has an icon.', { icon: 'check-mark-2' });
+// with a theme family
+notific8('My notification has a theme family.', { family: 'chicchat' });
+// with a theme
+notific8('My notification has a theme.', { theme: 'amethyst' });
+// make the notification sticky
+notific8('My notification is sticky.', { sticky: true });
+// change whether to notification is at the top or bottom
+notific8('My notification is at the bottom.', { horizontalEdge: 'bottom' });
+// change whether to notification is on the left or right
+notific8('My notification is on the left.', { verticalEdge: 'left' });
+// set the z-index
+notific8('My notification has a z-index of 1500.', { zindex: 1500 });
+// with custom close text
+notific8('Custom close text.', { closeText: 'près' });
+// with a height
+notific8('This notification has a height.', { height: 200 });
+// configure queuing
+notific8('configure', { queue: true } );
+// onInit event
+notific8('onInit event example.', {
+  onInit: function(data) {
+    console.log('--onInit--');
+    console.log('data:');
+    console.log(data);
+  }
+}
+// onCreate event
+notific8('onCreate event example.', {
+  onCreate: function(notification, data) {
+    console.log('--onCreate--');
+    console.log('notification:');
+    console.log(notification);
+    console.log('data:');
+    console.log(data);
+  }
+}
+// onClose event
+notific8('onClose event example.', {
+  onClose: function(notification, data) {
+    console.log('--onClose--');
+    console.log('notification:');
+    console.log(notification);
+    console.log('data:');
+    console.log(data);
+  }
+}
+// all options set
+notific8('My notification with all options.', {
+  life: 5000,
+  heading: 'Notification Heading',
+  icon: 'check-mark-2',
+  family: 'chicchat',
+  theme: 'amethyst',
+  height: 220,
+  sticky: true,
+  horizontalEdge: 'bottom',
+  verticalEdge: 'left',
+  zindex: 1500,
+  closeText: 'près',
+  onInit: function(data) {
+    console.log('--onInit--');
+    console.log('data:');
+    console.log(data);
+  },
+  onCreate: function(notification, data) {
+    console.log('--onCreate--');
+    console.log('notification:');
+    console.log(notification);
+    console.log('data:');
+    console.log(data);
+  },
+  onClose: function(notification, data) {
+    console.log('--onClose--');
+    console.log('notification:');
+    console.log(notification);
+    console.log('data:');
+    console.log(data);
+  }
+});
 
-    // set up your own default settings to save time and typing later
-    // NOTE this is not required
-    // NOTE the defaults for each theme family are assigned as properties of the height
-    $.notific8('configure', {
-      life: 5000,
-      family: 'chicchat'
-      theme: 'ruby',
-      icon: 'minus-circle',
-      sticky: true,
-      horizontalEdge: 'bottom',
-      verticalEdge: 'left',
-      zindex: 1500,
-      closeText: 'près',
-      height: {
-        legacy: 100,
-        atomic: 200,
-        chicchat: 3000
-      }
-    });
+// set up your own default settings to save time and typing later
+// NOTE this is not required
+// NOTE the defaults for each theme family are assigned as properties of the height
+notific8('configure', {
+  life: 5000,
+  family: 'chicchat'
+  theme: 'ruby',
+  icon: 'minus-circle',
+  sticky: true,
+  horizontalEdge: 'bottom',
+  verticalEdge: 'left',
+  zindex: 1500,
+  closeText: 'près',
+  height: {
+    legacy: 100,
+    atomic: 200,
+    chicchat: 3000,
+    materialish: 400
+  },
+  queue: true
+});
 
-    // set the zindex
-    $.notific8('zindex', 1500);
+// set the zindex
+notific8('zindex', 1500);
 
-    // destroy the plug-in's foot print (can be initialized by calling the plug-in again)
-    $.notific8('destroy');
+// destroy the plug-in's foot print (can be initialized by calling the plug-in again)
+notific8('destroy');
 
-    // remove all visible notifications but leaves the plug-in's foot print
-    $.notific8('remove');
+// remove all visible notifications but leaves the plug-in's foot print
+notific8('remove');
+```
