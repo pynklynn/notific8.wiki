@@ -1,4 +1,4 @@
-##Options
+## Notification Options
 
 * __life__ number of milliseconds that the notification will be visible (default: 10000)
 * __heading__ short heading for the notification
@@ -25,11 +25,10 @@
 * __onCreate__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
 * __onClose__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
 * __height__ (default varies depending on theme family, see CSS) (added in 3.0.1) option allow to the notification to be taller while maintaining the ability to maintain animations 
-* __queue__ Boolean for whether or not to queue notifications. This option is used when calling the _config_ method and is ignored when passed as part of a __notific8__ call (default: false) (added in 3.5)
 
 All of these settings are available to be configured. The configure function is used if you have specific settings such as theme and life that you want every notification to share. By configuring these settings, they become the new defaults and you don't have to type them for every notification. The configure function can be called multiple times.
 
-##Usage
+### Usage
 
 ```javascript
 // basic
@@ -138,8 +137,7 @@ notific8('configure', {
     atomic: 200,
     chicchat: 3000,
     materialish: 400
-  },
-  queue: true
+  }
 });
 
 // set the zindex
@@ -150,4 +148,23 @@ notific8('destroy');
 
 // remove all visible notifications but leaves the plug-in's foot print
 notific8('remove');
+```
+
+## Configuration Only Options
+
+* __queue__ Boolean for whether or not to queue notifications. This option is used when calling the _config_ method and is ignored when passed as part of a __notific8__ call (default: false) (added in 3.5)
+
+### Before First Run Only
+
+* __onContainerCreate__ Event handler for the event triggered when a container is created (added in 3.6)
+
+### Usage
+
+```javascript
+notific8('configure', {
+  queue: true,
+  onContainerCreate: function(container, options) {
+    // ...
+  }
+});
 ```
