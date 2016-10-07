@@ -4,10 +4,7 @@
 * __heading__ short heading for the notification
 * __icon__ string for the icon
     * Open the included demo file for an example of the included icons
-* __family__ (deprecated) string for the theme family (default: 'legacy') (added in 2.0)
-    * DEPRECATED in version 3.2, will be removed in 4.0 - use the option `theme` instead
 * __theme__ string for the theme (default: 'legacy')
-    * Starting in version 3.2, this corresponds to the name of the theme and `color` replaces the former functionality. The plug-in will change the settings and be backwards until version 4.0. Please update your code as soon as possible to the new settings.
     * Custom themes should be named .notific8-notification.family-[theme name] in your stylesheet - see note below about custom themes
 * __color__ string for the theme color (default: 'teal') (added in 3.2)
     * Custom theme colors should be named .notific8-notification.[color] in your stylesheet - see note below about custom themes
@@ -39,10 +36,10 @@ notific8('My notification message has a life span.', { life: 5000 });
 notific8('My notification has a heading line.', { heading: 'Notification Heading' });
 // with an icon
 notific8('My notification has an icon.', { icon: 'check-mark-2' });
-// with a theme family
-notific8('My notification has a theme family.', { family: 'chicchat' });
 // with a theme
-notific8('My notification has a theme.', { theme: 'amethyst' });
+notific8('My notification has a theme.', { theme: 'chicchat' });
+// with a color
+notific8('My notification has a color.', { color: 'amethyst' });
 // make the notification sticky
 notific8('My notification is sticky.', { sticky: true });
 // change whether to notification is at the top or bottom
@@ -90,8 +87,8 @@ notific8('My notification with all options.', {
   life: 5000,
   heading: 'Notification Heading',
   icon: 'check-mark-2',
-  family: 'chicchat',
-  theme: 'amethyst',
+  theme: 'chicchat',
+  color: 'amethyst',
   height: 220,
   sticky: true,
   horizontalEdge: 'bottom',
@@ -124,8 +121,8 @@ notific8('My notification with all options.', {
 // NOTE the defaults for each theme family are assigned as properties of the height
 notific8('configure', {
   life: 5000,
-  family: 'chicchat'
-  theme: 'ruby',
+  theme: 'chicchat'
+  color: 'ruby',
   icon: 'minus-circle',
   sticky: true,
   horizontalEdge: 'bottom',
