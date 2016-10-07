@@ -17,3 +17,11 @@ Custom colors can be created for this theme by calling the `notific8_chicchat_th
 The Atomic theme was added in version 2.1.0. It was inspired by the design of the notifications built into the Atom editor by GitHub. Built in colors for this theme include: amethyst, cerulean, mustard, onyx, pear, and tomato.
 
 Custom colors can be created for this theme by calling the `notific8_atomic_theme` mixin.
+
+## Materialish
+
+The Materialish theme was added in version 3.3.0. It was inspired by the specification for Material notifications. Build in colors for this theme include: twilight, lilrobot, cupcake, eclair, honeycomb, lollypop, marshmallow, strawberry, creamsicle, purple-rain, peafowl.
+
+The theme currently does not support the header option but will be refactored to include that option in the future.
+
+Custom colors can be created for this theme by calling the `notific8_materialish_theme` mixin.
