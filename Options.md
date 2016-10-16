@@ -22,6 +22,7 @@
 * __onCreate__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
 * __onClose__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
 * __height__ (default varies depending on theme family, see CSS) (added in 3.0.1) option allow to the notification to be taller while maintaining the ability to maintain animations 
+* __notificationName__ give the notification a specific name instead of a generated UUID (added in 4.1.0)
 
 All of these settings are available to be configured. The configure function is used if you have specific settings such as theme and life that you want every notification to share. By configuring these settings, they become the new defaults and you don't have to type them for every notification. The configure function can be called multiple times.
 
@@ -52,6 +53,8 @@ notific8('My notification has a z-index of 1500.', { zindex: 1500 });
 notific8('Custom close text.', { closeText: 'près' });
 // with a height
 notific8('This notification has a height.', { height: 200 });
+// with a notification name
+notific8('This notification has a name.', { notificationName: 'custom-name' });
 // configure queuing
 notific8('configure', { queue: true } );
 // onInit event
@@ -95,6 +98,7 @@ notific8('My notification with all options.', {
   verticalEdge: 'left',
   zindex: 1500,
   closeText: 'près',
+  notificationName: 'custom-name',
   onInit: function(data) {
     console.log('--onInit--');
     console.log('data:');
@@ -129,6 +133,7 @@ notific8('configure', {
   verticalEdge: 'left',
   zindex: 1500,
   closeText: 'près',
+  notificationName: 'custom-name',
   height: {
     legacy: 100,
     atomic: 200,
@@ -146,6 +151,10 @@ notific8('destroy');
 // remove all visible notifications but leaves the plug-in's foot print
 notific8('remove');
 ```
+
+// remove one or more notifications by name from the queue (only works if notification queuing is enabled)
+notific8('removeFromQueue', 'single-notification');
+notific8('removeFromQueue', [ 'notification1', 'notification2' ]);
 
 ## Configuration Only Options
 
