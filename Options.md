@@ -21,7 +21,6 @@
 * __onInit__ function that takes one parameter containing the data that notific8 is initialized with
 * __onCreate__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
 * __onClose__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
-* __height__ (default varies depending on theme family, see CSS) (added in 3.0.1) option allow to the notification to be taller while maintaining the ability to maintain animations 
 * __notificationName__ give the notification a specific name instead of a generated UUID (added in 4.1.0)
 
 All of these settings are available to be configured. The configure function is used if you have specific settings such as theme and life that you want every notification to share. By configuring these settings, they become the new defaults and you don't have to type them for every notification. The configure function can be called multiple times.
@@ -51,8 +50,6 @@ notific8('My notification is on the left.', { verticalEdge: 'left' });
 notific8('My notification has a z-index of 1500.', { zindex: 1500 });
 // with custom close text
 notific8('Custom close text.', { closeText: 'près' });
-// with a height
-notific8('This notification has a height.', { height: 200 });
 // with a notification name
 notific8('This notification has a name.', { notificationName: 'custom-name' });
 // configure queuing
@@ -92,7 +89,6 @@ notific8('My notification with all options.', {
   icon: 'check-mark-2',
   theme: 'chicchat',
   color: 'amethyst',
-  height: 220,
   sticky: true,
   horizontalEdge: 'bottom',
   verticalEdge: 'left',
@@ -133,13 +129,7 @@ notific8('configure', {
   verticalEdge: 'left',
   zindex: 1500,
   closeText: 'près',
-  notificationName: 'custom-name',
-  height: {
-    legacy: 100,
-    atomic: 200,
-    chicchat: 3000,
-    materialish: 400
-  }
+  notificationName: 'custom-name'
 });
 
 // set the zindex
