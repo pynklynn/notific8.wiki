@@ -22,7 +22,7 @@
 * __onCreate__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
 * __onClose__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
 * __notificationName__ give the notification a specific name instead of a generated UUID (added in 4.1.0)
-* __queue__ puts the notifications into a queue, showing only one at a time
+* __queue__ puts the notifications into a queue, showing only one at a time (default: false) (added in 3.5.0)
 
 All of these settings are available to be configured. The configure function is used if you have specific settings such as theme and life that you want every notification to share. By configuring these settings, they become the new defaults and you don't have to type them for every notification. The configure function can be called multiple times.
 
