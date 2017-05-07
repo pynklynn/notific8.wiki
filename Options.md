@@ -23,6 +23,7 @@
 * __onClose__ function that takes two parameters, one containing a pointer to the notification object and one containing the notification's data
 * __notificationName__ give the notification a specific name instead of a generated UUID (added in 4.1.0)
 * __queue__ puts the notifications into a queue, showing only one at a time (default: false) (added in 3.5.0)
+* __id__ adds the ability to use a custom ID for the notification (added in 4.4.0)
 
 All of these settings are available to be configured. The configure function is used if you have specific settings such as theme and life that you want every notification to share. By configuring these settings, they become the new defaults and you don't have to type them for every notification. The configure function can be called multiple times.
 
@@ -55,6 +56,8 @@ notific8('Custom close text.', { closeText: 'près' });
 notific8('This notification has a name.', { notificationName: 'custom-name' });
 // configure queuing
 notific8('configure', { queue: true } );
+// add a custom id
+notific8('This notification has a custom id.', { id: 'custom-id' });
 // onInit event
 notific8('onInit event example.', {
   onInit: function(data) {
@@ -96,6 +99,7 @@ notific8('My notification with all options.', {
   zindex: 1500,
   closeText: 'près',
   notificationName: 'custom-name',
+  id: 'custom-id',
   onInit: function(data) {
     console.log('--onInit--');
     console.log('data:');
