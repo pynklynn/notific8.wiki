@@ -8,11 +8,11 @@ That brings us to reaching version 5 at year 5. It has been a long time since th
 
 After a lot of thinking, here is my plan for version 5:
 
-* Swap the build system from Grunt to Webpack
+* Swap the build system
 * Redefine the HTML structure of the notifications
-* Update the code to Typescript including a class that represents the notification data
+* Update the code to Typescript including interfaces for other Typescript projects
 * Refine the styles to match the new HTML structure
-* Redefine the module system to make it easier to define modules
+* The ability to reuse notifications
 
 These changes may mean that some backwards compatibility is lost. However, after 5 years, the march toward better practices will improve this project and hopefully improve the usefulness of it.
 
