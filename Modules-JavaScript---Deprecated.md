@@ -1,3 +1,7 @@
+**Deprecated**
+
+**_Modules are no longer supported from version 5 onward. The library can easily be modified for customizations as needed._**
+
 Version 3.2 added the ability to write modules for the enhancement of the plugin depending on the developers needs. A developer now has the ability to write modules that can be registered to execute before or after the notification content.
 
 Along with the module system in version 3.2, the icon functionality was moved into a module. This includes all CoffeeScript, Scss, and font files used for generating the icon functionality.
