@@ -1,5 +1,7 @@
 ## Notification Options
 
+**Note:** These options are for versions before 5. For versions 5 and above, please see the readme file.
+
 * __life__ number of milliseconds that the notification will be visible (default: 10000)
 * __heading__ short heading for the notification
 * __icon__ string for the icon
